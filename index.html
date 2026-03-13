@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>盗食小鼠 - Mouse Food Thief</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+        
+        #gameContainer {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        canvas {
+            display: block;
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="1200" height="850"></canvas>
+    </div>
+    
+    <script src="js/config.js?v=20260313b"></script>
+    <script src="js/utils.js?v=20260313b"></script>
+    <script src="js/physics.js?v=20260313b"></script>
+    <script src="js/collision.js?v=20260313b"></script>
+    <script src="js/audio.js?v=20260313b"></script>
+    <script src="js/input.js?v=20260313b"></script>
+    <script src="js/entities/lasso.js?v=20260313b"></script>
+    <script src="js/entities/mouse.js?v=20260313b"></script>
+    <script src="js/entities/food.js?v=20260313b"></script>
+    <script src="js/entities/obstacle.js?v=20260313b"></script>
+    <script src="js/entities/cat.js?v=20260313b"></script>
+    <script src="js/managers/score.js?v=20260313b"></script>
+    <script src="js/managers/timer.js?v=20260313b"></script>
+    <script src="js/managers/item.js?v=20260313b"></script>
+    <script src="js/managers/level.js?v=20260313b"></script>
+    <script src="js/managers/shop.js?v=20260313b"></script>
+    <script src="js/renderer.js?v=20260313b"></script>
+    <script src="js/states/mainMenu.js?v=20260313b"></script>
+    <script src="js/states/nicknameInput.js?v=20260313b"></script>
+    <script src="js/states/levelPlaying.js?v=20260313b"></script>
+    <script src="js/states/levelPaused.js?v=20260313b"></script>
+    <script src="js/states/levelSuccess.js?v=20260313b"></script>
+    <script src="js/states/levelFailed.js?v=20260313b"></script>
+    <script src="js/states/shop.js?v=20260313b"></script>
+    <script src="js/states/gameComplete.js?v=20260313b"></script>
+    <script src="js/stateManager.js?v=20260313b"></script>
+    <script src="js/gameEngine.js?v=20260313b"></script>
+    <script src="js/main.js?v=20260313b"></script>
+</body>
+</html>
